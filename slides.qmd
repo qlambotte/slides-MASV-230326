@@ -1,0 +1,337 @@
+---
+title: "Mathématique appliquée aux sciences de la vie"
+subtitle: "Remédiation du 23/03/2026"
+lang: fr
+format: 
+ revealjs:
+      width: 1472
+      height: 920
+      theme: [default, clean.scss]
+      qrcode: 'assets/qrcode.png'
+      pdfl: '[Télécharger le PDF](assets/slides.pdf){.pdf-link target="_blank"}'
+      menu:
+        side: left
+      slide-number: true
+      html-math-method:
+        method: mathjax
+        url: "https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"
+      include-before-body:
+        - text: |
+            <script src="mathjax-config.js"></script>
+      transition: fade
+      revealjs-plugins:
+        - tldreveal
+      template-partials:
+        - title-slide.html
+
+---
+::: {.content-hidden}
+
+\newcommand{\dom}[1]{\text{dom}{\left(#1\right)}}
+\newcommand{\IR}{\mathbb{R}}
+\newcommand{\e}{\text{e}}
+\newcommand{\dx}{\text{d}x}
+\newcommand{\IQ}{\mathbb{Q}}
+\newcommand{\du}{\text{d}u}
+\newcommand{\IC}{\mathbb{C}}
+\newcommand{\i}{\textbf{i}}
+\newcommand{\dy}{\text{d}y}
+\newcommand{\dt}{\text{d}t}
+
+\newcommand{\vect}[1]{\overrightarrow{#1}}
+\newcommand{\nv}[1]{\lVert\overrightarrow{#1}\rVert}
+
+
+
+:::
+
+
+## 
+
+:::{.exr nbr="1"}
+On considère l'équation $y'(t)-t^2y(t)+\dfrac{2}{t^3}+1=0$.
+
+1. Donner la solution générale de l’équation homogène associée.
+
+2. Parmi les fonctions suivantes, indiquer celle(s) qui satisfont l’équation non-homogène :
+
+$$
+y_1(t)=1, \quad y_2(t)=t, \quad y_3(t)=\frac{1}{t^2}, \quad y_4(t)=\frac{1}{t^3}.
+$$
+
+3. Donner la solution générale de l’équation non-homogène.
+:::
+
+**Réponses finales:**
+
+1. $y(t)=C\e^{\frac{t^3}{3}}$ où $C\in\IR$. (1 point)
+
+2. Seule $y_3$ est une solution de l'équation. (1 point)
+
+3. $y(t)=C\e^{\frac{t^3}{3}}+\dfrac{1}{t^2}$, où $C\in\IR$. (1 point)
+
+
+
+##
+
+:::{.exr nbr="1"}
+On considère l'équation $y'(t)-t^2y(t)+\dfrac{2}{t^3}+1=0$.
+
+1. Donner la solution générale de l’équation homogène associée.
+
+:::
+
+1. Équation homogène: $y'(t)-t^2y(t)=0$.
+
+2. Il s'agit d'une équation séparable: 
+  - Si $y$ n'est pas nulle: $y'(t)-t^2y(t)=0\Leftrightarrow \dfrac{\dy}{\dt}=t^2y\Leftrightarrow \dfrac{\dy}{y}=t^2\dt$.
+    
+    Donc: $\ln(|y|)=\int\dfrac{\dy}{y}=\int t^2\dt=\dfrac{t^3}{3}+k,\textrm{ où }k\in\IR$.
+    
+    Donc: $\ln(|y|)=\dfrac{t^3}{3}+k\Leftrightarrow |y|=\e^{\frac{t^3}{3}+k}\Leftrightarrow y=\pm\e^{\frac{t^3}{3}+k}=\pm\e^k\e^{\frac{t^3}{3}}=C\e^{\frac{t^3}{3}},$ où $C\in\IR_0$.
+  - $y(t)=0$ est une solution puisque $(0)'-t^2\cdot 0=0-0=0$.
+  - Conlusion: la solution générale est $y(t)=C\e^{\frac{t^3}{3}},$ où $C\in\IR$.
+
+##
+
+:::{.exr nbr="1"}
+On considère l'équation $y'(t)-t^2y(t)+\dfrac{2}{t^3}+1=0$.
+
+
+2. Parmi les fonctions suivantes, indiquer celle(s) qui satisfont l’équation non-homogène :
+
+$$
+y_1(t)=1, \quad y_2(t)=t, \quad y_3(t)=\frac{1}{t^2}, \quad y_4(t)=\frac{1}{t^3}.
+$$
+
+:::
+
+On vérifie pour chaque fonction si elle est solution: 
+
+- $y_1'-t^2y_1+\dfrac{2}{t^3}+1=(1)'-t^2\cdot 1 +\dfrac{2}{t^3}+1=0-t^2+\dfrac{2}{t^3}+1\neq 0$. Donc $y_1$ **n'est pas** une solution.
+- $y_2'-t^2y_2+\dfrac{2}{t^3}+1=(t)'-t^2\cdot t +\dfrac{2}{t^3}+1=1-t^3+\dfrac{2}{t^3}+1\neq 0$. Donc $y_2$ **n'est pas** une solution.
+- $y_3'-t^2y_3+\dfrac{2}{t^3}+1=\left(\dfrac{1}{t^2}\right)'-t^2\cdot \dfrac{1}{t^2} +\dfrac{2}{t^3}+1=\dfrac{-2}{t^3}-1+\dfrac{2}{t^3}+1= 0$. Donc $y_3$ **est** une solution.
+- $y_4'-t^2y_4+\dfrac{2}{t^3}+1=\left(\dfrac{1}{t^3}\right)'-t^2\cdot \dfrac{1}{t^3} +\dfrac{2}{t^3}+1=\dfrac{-3}{t^4}-\dfrac{1}{t}+\dfrac{2}{t^3}+1\neq 0$. Donc $y_4$ **n'est pas** une solution.
+
+
+##
+
+:::{.exr nbr="1"}
+On considère l'équation $y'(t)-t^2y(t)+\dfrac{2}{t^3}+1=0$.
+
+
+3. Donner la solution générale de l’équation non-homogène.
+:::
+
+On applique le principe de superposition: on connait:
+
+1. la solution générale de l'équation homogène: $C\e^{\frac{t^3}{3}}$, où $C\in\IR$.
+
+2. une solution de l'équation non-homogène: $\dfrac{1}{t^2}$.
+
+Donc la solution générale de l'équation non-homogène est $C\e^{\frac{t^3}{3}}+\dfrac{1}{t^2}$, où $C\in\IR$.
+
+## 
+:::{.exr nbr="2"}
+1. Donner la solution générale de $y''(t)-2y'(t)+10y(t)=0$.
+
+2. Déterminer la solution vérifiant: $y(0)=1$ et $y'(0)=1$.
+:::
+
+**Réponses finales:**
+
+1. $y(t)=\e^{t}\left(k_1\cos(3t)+k_2\sin(3t)\right)$ où $k_1,k_2\in\IR$.
+2. $y(t)=\e^{t}\cos(3t)$
+
+##
+
+:::{.exr nbr="2"}
+1. Donner la solution générale de $y''(t)-2y'(t)+10y(t)=0$.
+
+:::
+
+1. Il s'agit d'une équation linéaire d'ordre 2 à coefficients constants. Elle est de plus homogène.
+
+2. Calculons les racines du polynôme caractéristique de l'équation: $P(X)=X^2-2X+10$.
+
+  On a: $\Delta= (-2)^2-4\cdot 10=-36$. On obtient donc deux racines complexes: $\dfrac{2\pm\sqrt{36}\i}{2}=1\pm 3\i$.
+
+  Donc la solution générale de l'équation est:
+
+$$
+y(t)=\e^{t}\left(k_1\cos(3t)+k_2\sin(3t)\right)\text{ où }k_1,k_2\in\IR.
+$$
+
+##
+
+:::{.exr nbr="2"}
+
+2. Déterminer la solution vérifiant: $y(0)=1$ et $y'(0)=1$.
+:::
+
+La solution générale de l'équation étant $y(t)=\e^{t}\left(k_1\cos(3t)+k_2\sin(3t)\right)$ où $k_1,k_2\in\IR$, on cherche à déterminer $k_1$ et $k_2$ de sorte à ce que $y(0)=1$ et $y'(0)=1$:
+
+1. $y(0)=\e^{0}(k_1\cos(3\cdot 0)+k_2\sin(3\cdot 0))=1\cdot(k_1\cdot 1+k_2\cdot 0)=k_1=1$. Donc ici, $k_1=1$.
+2. Calculons $y'$: 
+
+  \begin{align*}
+  y'=(\e^{t}\left(k_1\cos(3t)+k_2\sin(3t)\right))'&=(\e^{t})'\left(k_1\cos(3t)+k_2\sin(3t)\right)+\e^{t}\left(k_1\cos(3t)+k_2\sin(3t)\right)'\\
+  &=\e^{t}\left(k_1\cos(3t)+k_2\sin(3t)\right)+\e^{t}\left(-3k_1\sin(3t)+3k_2\cos(3t)\right)
+  \end{align*}
+
+3. $y'(0)=\e^{0}\left(k_1\cos(3\cdot 0)+k_2\sin(3\cdot 0)\right)+\e^{0}\left(-3k_1\sin(3\cdot 0)+3k_2\cos(3\cdot 0)\right)=1+3k_2=1$. 
+
+Donc $k_2=0$.
+
+4. Donc la solution cherchée est $y(t)=\e^t\cos(3t)$.
+
+##
+
+:::{.exr nbr="3"}
+Donner la solution générale de : $y'(t)-\cos(t)y(t)=y(t)$
+:::
+
+**Réponse finale:** $C\e^{t+\sin(t)}$, où $C\in\IR$
+
+##
+
+:::{.exr nbr="3"}
+Donner la solution générale de : $y'(t)-\cos(t)y(t)=y(t)$
+:::
+
+1. Il s'agit d'une équation linéaire d'ordre 1 qui est homogène avec des coefficients variables. Elle est séparable:
+
+$$
+y'(t)-\cos(t)y(t)=y(t)\Leftrightarrow y'(t)=y(t)+\cos(t)y(t)\Leftrightarrow y'(t)=y(t)(1+\cos(t)).
+$$
+
+2. On applique la méthode de séparation des variables:
+
+  - Si $y$ est non nulle: $y'(t)=y(t)(1+\cos(t))\Leftrightarrow \dfrac{\dy}{\dt}=y(1+\cos(t))\Leftrightarrow\dfrac{\dy}{y}=(1+\cos(t))\dt$
+
+    Donc: $\ln(|y|)=\int \dfrac{\dy}{y}=\int(1+\cos(t))\dt=t+\sin(t)+k\text{ où }k\in\IR.$
+
+    Donc: $y=C\e^{t+\sin(t)}$ où $C\in\IR_0$
+
+  - Si $y=0$, alors $y$ est une solution.
+
+3. Conclusion: la solution générale est $y=C\e^{t+\sin(t)}$ où $C\in\IR$.
+
+## 
+
+:::{.exr nbr="4"}
+ La loi de refroidissement de Newton a pour but de modeliser l'évolution en fonction
+du temps (en heures) de la temperature d'un corps plongé dans un milieu de température ambiante connue. Cette loi s'exprime comme l'equation différentielle
+$$
+y'(t) = -\kappa (y(t)-T_a),
+$$
+
+où $y(t)$ est la temperature du corps au moment $t$, $T_a$ est la temperature ambiante du milieu (qui reste
+constante) et $\kappa>0$ est une constante qui depend du milieu.
+
+1. Donner une interprétation de cette loi (que signifie-t-elle en français ?).
+
+2. Donner la solution de l’équation différentielle ci-dessus (en fonction de $T_a$ et de $\kappa$).
+
+3. Un cadavre est découvert dans une cave maintenue à une température de $17^\circ$ . Au moment de la
+découverte du corps, sa température est de $25^\circ$ et elle passe à $20^\circ$ trois heures plus tard. En sup-
+posant que la température du corps au moment du décès est de $37^\circ$ et que la loi de refroidissement
+de Newton donnée ci-dessus s'applique, quel est le délai écoulé entre le décès et la découverte du
+cadavre ?
+:::
+
+##
+
+:::{.exr nbr="4"}
+ La loi de refroidissement de Newton a pour but de modeliser l'évolution en fonction
+du temps (en heures) de la temperature d'un corps plongé dans un milieu de température ambiante connue. Cette loi s'exprime comme l'equation différentielle
+$$
+y'(t) = -\kappa (y(t)-T_a),
+$$
+
+où $y(t)$ est la temperature du corps au moment $t$, $T_a$ est la temperature ambiante du milieu (qui reste
+constante) et $\kappa>0$ est une constante qui depend du milieu.
+
+1. Donner une interprétation de cette loi (que signifie-t-elle en français ?).
+
+:::
+
+Selon cette loi, le taux de variations $y'(t)$ de la température d'un corps (homogène) plongé dans un milieu (homogène) est directement proportionnel à $y(t)-T_a$, la différence de température entre le corps et le milieu; le facteur de proportionnalité dépendant du milieu.
+
+##
+
+:::{.exr nbr="4"}
+$$
+y'(t) = -\kappa (y(t)-T_a),
+$$
+
+
+2. Donner la solution de l’équation différentielle ci-dessus (en fonction de $T_a$ et de $\kappa$).
+
+
+:::
+
+1. L'équation est une équation linéaire d'ordre 1 à coefficients constants. Soit on applique la formule du cours (slide 15 du cours) soit on applique la méthode de séparation des variables.
+
+2. On va appliquer la formule de la slide 15 du cours:
+$$
+y'(t) = -\kappa (y(t)-T_a)= -\kappa y(t)+\kappa T_a.
+$$
+
+Donc on applique la formule de la slide 15 avec $a=-\kappa$ et $b=\kappa T_a$. Donc 
+
+$$
+y(t)=k\e^{at}-\dfrac{b}{a}=k\e^{-\kappa t}-\dfrac{\kappa T_a}{-\kappa}=k\e^{-\kappa t}+T_a,\text{ où }k\in\IR.
+$$
+
+On a $y(0)=k-T_a$ et donc $k=y(0)-T_a$. Finalement, on a $y(t)=(y(0)-T_a)\e^{-\kappa t}+T_a$.
+
+##
+
+
+:::{.exr nbr="4"}
+
+3. Un cadavre est découvert dans une cave maintenue à une température de $17^\circ$ . Au moment de la
+découverte du corps, sa température est de $25^\circ$ et elle passe à $20^\circ$ trois heures plus tard. En sup-
+posant que la température du corps au moment du décès est de $37^\circ$ et que la loi de refroidissement
+de Newton donnée ci-dessus s'applique, quel est le délai écoulé entre le décès et la découverte du
+cadavre ?
+:::
+
+1. Grâce à la question précédente, $y(t)=(y(0)-T_a)\e^{-\kappa t}+T_a$.
+2. On note $t_1$ le temps où le cadavre a été découvert et on suppose que le décès a eu lieu au temps 0. L'énoncé nous dit que $T_a=17$, $y(0)=37$, $y(t_1)=25$ et $y(t_1+3)=20$.
+
+3. Cherchons $t_1$ sur base des données de l'énoncé: $y(t)=20\e^{-\kappa t}+17$.
+
+  - $y(t_1)=20\e^{-\kappa t_1}+17=25\Leftrightarrow 20\e^{-\kappa t_1}=8\Leftrightarrow\e^{-\kappa t_1}=\dfrac{2}{5}\Leftrightarrow -\kappa t_1=\ln(2/5)$
+  - $y(t_1+3)=20\e^{-\kappa (t_1+3)}+17=20\Leftrightarrow 20\e^{-\kappa (t_1+3)}=3\Leftrightarrow\e^{-\kappa (t_1+3)}=\dfrac{3}{20}\Leftrightarrow -\kappa (t_1+3)=\ln(3/20)$
+
+##
+
+On a donc le système suivant pour déterminer $\kappa$ et $t_1$:
+
+$$
+\begin{cases}
+-\kappa t_1=\ln(2/5)\\
+-\kappa(t_1+3)=\ln(3/20)
+\end{cases}
+\Leftrightarrow
+\begin{cases}
+-\kappa t_1=\ln(2/5)\\
+-\kappa t_1-3\kappa=\ln(3/20)
+\end{cases}
+$$
+
+La première équation de ce système permet de substituer $-\kappa t_1$ par $\ln(2/5)$. Donc:
+
+$$
+\ln(2/5)-3\kappa=\ln(3/20)\Leftrightarrow\ln(2/5)-\ln(3/20)=3\kappa\Leftrightarrow\kappa=\dfrac{1}{3}\ln(8/3).
+$$
+
+Donc en remplaçant $\kappa$ par $\dfrac{1}{3}\ln(8/3)$ dans la première équation, on obtient:
+
+$$
+t=\dfrac{-3\ln(2/5)}{\ln(8/3)}\simeq 2,8
+$$
+
+On a donc trouvé le corps environ 2h48min après le décès.
