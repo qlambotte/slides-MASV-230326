@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "slides.html#section",
+    "href": "slides.html#section",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "On considère l’équation \\(y'(t)-t^2y(t)+\\dfrac{2}{t^3}+1=0\\).\n\nDonner la solution générale de l’équation homogène associée.\nParmi les fonctions suivantes, indiquer celle(s) qui satisfont l’équation non-homogène :\n\n\\[\ny_1(t)=1, \\quad y_2(t)=t, \\quad y_3(t)=\\frac{1}{t^2}, \\quad y_4(t)=\\frac{1}{t^3}.\n\\]\n\nDonner la solution générale de l’équation non-homogène.\n\n\nRéponses finales:\n\n\\(y(t)=C\\text{e}^{\\frac{t^3}{3}}\\) où \\(C\\in\\mathbb{R}\\). (1 point)\nSeule \\(y_3\\) est une solution de l’équation. (1 point)\n\\(y(t)=C\\text{e}^{\\frac{t^3}{3}}+\\dfrac{1}{t^2}\\), où \\(C\\in\\mathbb{R}\\). (1 point)"
+  },
+  {
+    "objectID": "slides.html#section-1",
+    "href": "slides.html#section-1",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "On considère l’équation \\(y'(t)-t^2y(t)+\\dfrac{2}{t^3}+1=0\\).\n\nDonner la solution générale de l’équation homogène associée.\n\n\n\nÉquation homogène: \\(y'(t)-t^2y(t)=0\\).\nIl s’agit d’une équation séparable:\n\n\nSi \\(y\\) n’est pas nulle: \\(y'(t)-t^2y(t)=0\\Leftrightarrow \\dfrac{\\text{d}y}{\\text{d}t}=t^2y\\Leftrightarrow \\dfrac{\\text{d}y}{y}=t^2\\text{d}t\\).\nDonc: \\(\\ln(|y|)=\\int\\dfrac{\\text{d}y}{y}=\\int t^2\\text{d}t=\\dfrac{t^3}{3}+k,\\textrm{ où }k\\in\\mathbb{R}\\).\nDonc: \\(\\ln(|y|)=\\dfrac{t^3}{3}+k\\Leftrightarrow |y|=\\text{e}^{\\frac{t^3}{3}+k}\\Leftrightarrow y=\\pm\\text{e}^{\\frac{t^3}{3}+k}=\\pm\\text{e}^k\\text{e}^{\\frac{t^3}{3}}=C\\text{e}^{\\frac{t^3}{3}},\\) où \\(C\\in\\mathbb{R}_0\\).\n\\(y(t)=0\\) est une solution puisque \\((0)'-t^2\\cdot 0=0-0=0\\).\nConlusion: la solution générale est \\(y(t)=C\\text{e}^{\\frac{t^3}{3}},\\) où \\(C\\in\\mathbb{R}\\)."
+  },
+  {
+    "objectID": "slides.html#section-2",
+    "href": "slides.html#section-2",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "On considère l’équation \\(y'(t)-t^2y(t)+\\dfrac{2}{t^3}+1=0\\).\n\nParmi les fonctions suivantes, indiquer celle(s) qui satisfont l’équation non-homogène :\n\n\\[\ny_1(t)=1, \\quad y_2(t)=t, \\quad y_3(t)=\\frac{1}{t^2}, \\quad y_4(t)=\\frac{1}{t^3}.\n\\]\n\nOn vérifie pour chaque fonction si elle est solution:\n\n\\(y_1'-t^2y_1+\\dfrac{2}{t^3}+1=(1)'-t^2\\cdot 1 +\\dfrac{2}{t^3}+1=0-t^2+\\dfrac{2}{t^3}+1\\neq 0\\). Donc \\(y_1\\) n’est pas une solution.\n\\(y_2'-t^2y_2+\\dfrac{2}{t^3}+1=(t)'-t^2\\cdot t +\\dfrac{2}{t^3}+1=1-t^3+\\dfrac{2}{t^3}+1\\neq 0\\). Donc \\(y_2\\) n’est pas une solution.\n\\(y_3'-t^2y_3+\\dfrac{2}{t^3}+1=\\left(\\dfrac{1}{t^2}\\right)'-t^2\\cdot \\dfrac{1}{t^2} +\\dfrac{2}{t^3}+1=\\dfrac{-2}{t^3}-1+\\dfrac{2}{t^3}+1= 0\\). Donc \\(y_3\\) est une solution.\n\\(y_4'-t^2y_4+\\dfrac{2}{t^3}+1=\\left(\\dfrac{1}{t^3}\\right)'-t^2\\cdot \\dfrac{1}{t^3} +\\dfrac{2}{t^3}+1=\\dfrac{-3}{t^4}-\\dfrac{1}{t}+\\dfrac{2}{t^3}+1\\neq 0\\). Donc \\(y_4\\) n’est pas une solution."
+  },
+  {
+    "objectID": "slides.html#section-3",
+    "href": "slides.html#section-3",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "On considère l’équation \\(y'(t)-t^2y(t)+\\dfrac{2}{t^3}+1=0\\).\n\nDonner la solution générale de l’équation non-homogène.\n\n\nOn applique le principe de superposition: on connait:\n\nla solution générale de l’équation homogène: \\(C\\text{e}^{\\frac{t^3}{3}}\\), où \\(C\\in\\mathbb{R}\\).\nune solution de l’équation non-homogène: \\(\\dfrac{1}{t^2}\\).\n\nDonc la solution générale de l’équation non-homogène est \\(C\\text{e}^{\\frac{t^3}{3}}+\\dfrac{1}{t^2}\\), où \\(C\\in\\mathbb{R}\\)."
+  },
+  {
+    "objectID": "slides.html#section-4",
+    "href": "slides.html#section-4",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "Donner la solution générale de \\(y''(t)-2y'(t)+10y(t)=0\\).\nDéterminer la solution vérifiant: \\(y(0)=1\\) et \\(y'(0)=1\\).\n\n\nRéponses finales:\n\n\\(y(t)=\\text{e}^{t}\\left(k_1\\cos(3t)+k_2\\sin(3t)\\right)\\) où \\(k_1,k_2\\in\\mathbb{R}\\).\n\\(y(t)=\\text{e}^{t}\\cos(3t)\\)"
+  },
+  {
+    "objectID": "slides.html#section-5",
+    "href": "slides.html#section-5",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "Donner la solution générale de \\(y''(t)-2y'(t)+10y(t)=0\\).\n\n\n\nIl s’agit d’une équation linéaire d’ordre 2 à coefficients constants. Elle est de plus homogène.\nCalculons les racines du polynôme caractéristique de l’équation: \\(P(X)=X^2-2X+10\\).\n\nOn a: \\(\\Delta= (-2)^2-4\\cdot 10=-36\\). On obtient donc deux racines complexes: \\(\\dfrac{2\\pm\\sqrt{36}\\textbf{i}}{2}=1\\pm 3\\textbf{i}\\).\nDonc la solution générale de l’équation est:\n\\[\ny(t)=\\text{e}^{t}\\left(k_1\\cos(3t)+k_2\\sin(3t)\\right)\\text{ où }k_1,k_2\\in\\mathbb{R}.\n\\]"
+  },
+  {
+    "objectID": "slides.html#section-6",
+    "href": "slides.html#section-6",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "Déterminer la solution vérifiant: \\(y(0)=1\\) et \\(y'(0)=1\\).\n\n\nLa solution générale de l’équation étant \\(y(t)=\\text{e}^{t}\\left(k_1\\cos(3t)+k_2\\sin(3t)\\right)\\) où \\(k_1,k_2\\in\\mathbb{R}\\), on cherche à déterminer \\(k_1\\) et \\(k_2\\) de sorte à ce que \\(y(0)=1\\) et \\(y'(0)=1\\):\n\n\\(y(0)=\\text{e}^{0}(k_1\\cos(3\\cdot 0)+k_2\\sin(3\\cdot 0))=1\\cdot(k_1\\cdot 1+k_2\\cdot 0)=k_1=1\\). Donc ici, \\(k_1=1\\).\nCalculons \\(y'\\):\n\n\\[\\begin{align*}\n  y'=(\\text{e}^{t}\\left(k_1\\cos(3t)+k_2\\sin(3t)\\right))'&=(\\text{e}^{t})'\\left(k_1\\cos(3t)+k_2\\sin(3t)\\right)+\\text{e}^{t}\\left(k_1\\cos(3t)+k_2\\sin(3t)\\right)'\\\\\n  &=\\text{e}^{t}\\left(k_1\\cos(3t)+k_2\\sin(3t)\\right)+\\text{e}^{t}\\left(-3k_1\\sin(3t)+3k_2\\cos(3t)\\right)\n  \\end{align*}\\]\n\n\\(y'(0)=\\text{e}^{0}\\left(k_1\\cos(3\\cdot 0)+k_2\\sin(3\\cdot 0)\\right)+\\text{e}^{0}\\left(-3k_1\\sin(3\\cdot 0)+3k_2\\cos(3\\cdot 0)\\right)=1+3k_2=1\\).\n\nDonc \\(k_2=0\\).\n\nDonc la solution cherchée est \\(y(t)=\\text{e}^t\\cos(3t)\\)."
+  },
+  {
+    "objectID": "slides.html#section-7",
+    "href": "slides.html#section-7",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "Donner la solution générale de : \\(y'(t)-\\cos(t)y(t)=y(t)\\)\n\nRéponse finale: \\(C\\text{e}^{t+\\sin(t)}\\), où \\(C\\in\\mathbb{R}\\)"
+  },
+  {
+    "objectID": "slides.html#section-8",
+    "href": "slides.html#section-8",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "Donner la solution générale de : \\(y'(t)-\\cos(t)y(t)=y(t)\\)\n\n\nIl s’agit d’une équation linéaire d’ordre 1 qui est homogène avec des coefficients variables. Elle est séparable:\n\n\\[\ny'(t)-\\cos(t)y(t)=y(t)\\Leftrightarrow y'(t)=y(t)+\\cos(t)y(t)\\Leftrightarrow y'(t)=y(t)(1+\\cos(t)).\n\\]\n\nOn applique la méthode de séparation des variables:\n\n\nSi \\(y\\) est non nulle: \\(y'(t)=y(t)(1+\\cos(t))\\Leftrightarrow \\dfrac{\\text{d}y}{\\text{d}t}=y(1+\\cos(t))\\Leftrightarrow\\dfrac{\\text{d}y}{y}=(1+\\cos(t))\\text{d}t\\)\nDonc: \\(\\ln(|y|)=\\int \\dfrac{\\text{d}y}{y}=\\int(1+\\cos(t))\\text{d}t=t+\\sin(t)+k\\text{ où }k\\in\\mathbb{R}.\\)\nDonc: \\(y=C\\text{e}^{t+\\sin(t)}\\) où \\(C\\in\\mathbb{R}_0\\)\nSi \\(y=0\\), alors \\(y\\) est une solution.\n\n\nConclusion: la solution générale est \\(y=C\\text{e}^{t+\\sin(t)}\\) où \\(C\\in\\mathbb{R}\\)."
+  },
+  {
+    "objectID": "slides.html#section-9",
+    "href": "slides.html#section-9",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "La loi de refroidissement de Newton a pour but de modeliser l’évolution en fonction du temps (en heures) de la temperature d’un corps plongé dans un milieu de température ambiante connue. Cette loi s’exprime comme l’equation différentielle \\[\ny'(t) = -\\kappa (y(t)-T_a),\n\\]\noù \\(y(t)\\) est la temperature du corps au moment \\(t\\), \\(T_a\\) est la temperature ambiante du milieu (qui reste constante) et \\(\\kappa&gt;0\\) est une constante qui depend du milieu.\n\nDonner une interprétation de cette loi (que signifie-t-elle en français ?).\nDonner la solution de l’équation différentielle ci-dessus (en fonction de \\(T_a\\) et de \\(\\kappa\\)).\nUn cadavre est découvert dans une cave maintenue à une température de \\(17^\\circ\\) . Au moment de la découverte du corps, sa température est de \\(25^\\circ\\) et elle passe à \\(20^\\circ\\) trois heures plus tard. En sup- posant que la température du corps au moment du décès est de \\(37^\\circ\\) et que la loi de refroidissement de Newton donnée ci-dessus s’applique, quel est le délai écoulé entre le décès et la découverte du cadavre ?"
+  },
+  {
+    "objectID": "slides.html#section-10",
+    "href": "slides.html#section-10",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "La loi de refroidissement de Newton a pour but de modeliser l’évolution en fonction du temps (en heures) de la temperature d’un corps plongé dans un milieu de température ambiante connue. Cette loi s’exprime comme l’equation différentielle \\[\ny'(t) = -\\kappa (y(t)-T_a),\n\\]\noù \\(y(t)\\) est la temperature du corps au moment \\(t\\), \\(T_a\\) est la temperature ambiante du milieu (qui reste constante) et \\(\\kappa&gt;0\\) est une constante qui depend du milieu.\n\nDonner une interprétation de cette loi (que signifie-t-elle en français ?).\n\n\nSelon cette loi, le taux de variations \\(y'(t)\\) de la température d’un corps (homogène) plongé dans un milieu (homogène) est directement proportionnel à \\(y(t)-T_a\\), la différence de température entre le corps et le milieu; le facteur de proportionnalité dépendant du milieu."
+  },
+  {
+    "objectID": "slides.html#section-11",
+    "href": "slides.html#section-11",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "\\[\ny'(t) = -\\kappa (y(t)-T_a),\n\\]\n\nDonner la solution de l’équation différentielle ci-dessus (en fonction de \\(T_a\\) et de \\(\\kappa\\)).\n\n\n\nL’équation est une équation linéaire d’ordre 1 à coefficients constants. Soit on applique la formule du cours (slide 15 du cours) soit on applique la méthode de séparation des variables.\nOn va appliquer la formule de la slide 15 du cours: \\[\ny'(t) = -\\kappa (y(t)-T_a)= -\\kappa y(t)+\\kappa T_a.\n\\]\n\nDonc on applique la formule de la slide 15 avec \\(a=-\\kappa\\) et \\(b=\\kappa T_a\\). Donc\n\\[\ny(t)=k\\text{e}^{at}-\\dfrac{b}{a}=k\\text{e}^{-\\kappa t}-\\dfrac{\\kappa T_a}{-\\kappa}=k\\text{e}^{-\\kappa t}+T_a,\\text{ où }k\\in\\mathbb{R}.\n\\]\nOn a \\(y(0)=k-T_a\\) et donc \\(k=y(0)-T_a\\). Finalement, on a \\(y(t)=(y(0)-T_a)\\text{e}^{-\\kappa t}+T_a\\)."
+  },
+  {
+    "objectID": "slides.html#section-12",
+    "href": "slides.html#section-12",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "Un cadavre est découvert dans une cave maintenue à une température de \\(17^\\circ\\) . Au moment de la découverte du corps, sa température est de \\(25^\\circ\\) et elle passe à \\(20^\\circ\\) trois heures plus tard. En sup- posant que la température du corps au moment du décès est de \\(37^\\circ\\) et que la loi de refroidissement de Newton donnée ci-dessus s’applique, quel est le délai écoulé entre le décès et la découverte du cadavre ?\n\n\n\nGrâce à la question précédente, \\(y(t)=(y(0)-T_a)\\text{e}^{-\\kappa t}+T_a\\).\nOn note \\(t_1\\) le temps où le cadavre a été découvert et on suppose que le décès a eu lieu au temps 0. L’énoncé nous dit que \\(T_a=17\\), \\(y(0)=37\\), \\(y(t_1)=25\\) et \\(y(t_1+3)=20\\).\nCherchons \\(t_1\\) sur base des données de l’énoncé: \\(y(t)=20\\text{e}^{-\\kappa t}+17\\).\n\n\n\\(y(t_1)=20\\text{e}^{-\\kappa t_1}+17=25\\Leftrightarrow 20\\text{e}^{-\\kappa t_1}=8\\Leftrightarrow\\text{e}^{-\\kappa t_1}=\\dfrac{2}{5}\\Leftrightarrow -\\kappa t_1=\\ln(2/5)\\)\n\\(y(t_1+3)=20\\text{e}^{-\\kappa (t_1+3)}+17=20\\Leftrightarrow 20\\text{e}^{-\\kappa (t_1+3)}=3\\Leftrightarrow\\text{e}^{-\\kappa (t_1+3)}=\\dfrac{3}{20}\\Leftrightarrow -\\kappa (t_1+3)=\\ln(3/20)\\)"
+  },
+  {
+    "objectID": "slides.html#section-13",
+    "href": "slides.html#section-13",
+    "title": "Mathématique appliquée aux sciences de la vie",
+    "section": "",
+    "text": "On a donc le système suivant pour déterminer \\(\\kappa\\) et \\(t_1\\):\n\\[\n\\begin{cases}\n-\\kappa t_1=\\ln(2/5)\\\\\n-\\kappa(t_1+3)=\\ln(3/20)\n\\end{cases}\n\\Leftrightarrow\n\\begin{cases}\n-\\kappa t_1=\\ln(2/5)\\\\\n-\\kappa t_1-3\\kappa=\\ln(3/20)\n\\end{cases}\n\\]\nLa première équation de ce système permet de substituer \\(-\\kappa t_1\\) par \\(\\ln(2/5)\\). Donc:\n\\[\n\\ln(2/5)-3\\kappa=\\ln(3/20)\\Leftrightarrow\\ln(2/5)-\\ln(3/20)=3\\kappa\\Leftrightarrow\\kappa=\\dfrac{1}{3}\\ln(8/3).\n\\]\nDonc en remplaçant \\(\\kappa\\) par \\(\\dfrac{1}{3}\\ln(8/3)\\) dans la première équation, on obtient:\n\\[\nt=\\dfrac{-3\\ln(2/5)}{\\ln(8/3)}\\simeq 2,8\n\\]\nOn a donc trouvé le corps environ 2h48min après le décès."
+  }
+]
